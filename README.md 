@@ -1,0 +1,26 @@
+# AI-Powered Sales Forecasting Dashboard
+
+## Task 1 – Future Interns Internship
+
+This project predicts future sales trends using historical retail sales data.
+A time series forecasting model is built using Facebook Prophet.
+
+## Tools & Technologies
+- Python
+- Pandas
+- Matplotlib
+- Prophet
+- Scikit-learn
+
+## Dataset
+Monthly retail sales data stored in `data/sales.csv`.
+
+## Approach
+1. Load and preprocess sales data
+2. Train a Prophet forecasting model
+3. Predict sales for the next 6 months
+4. Visualize historical and forecasted sales trends
+
+## Output
+The forecast graph is saved as:
+outputs/sales_forecast.png
